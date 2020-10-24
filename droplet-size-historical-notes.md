@@ -1,7 +1,7 @@
 Full list of sizes: https://slugs.do-api.dev/
 
 These comments were removed from wither.rb, and the size moved to a constant at the top of the file.
-via commit: 
+via commit: 11579d4
 
 ```
 # We seem to need more than 8GB minimum, FWIW.
